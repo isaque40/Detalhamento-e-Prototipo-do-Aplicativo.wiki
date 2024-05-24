@@ -1,10 +1,11 @@
-> > > > > > > **### ## # CLSP**
-**### ## #  (Cuide-se Litoral de São Paulo)**
+### ### ****CLSP****
+### ### ****(Cuide-se Litoral de São Paulo)****
+
 
 Alexandre Luiz Teixeira 
 Isaque Sérgio da Silva
 
-Proposta da Aplicação
+## ## Proposta da Aplicação
 
 O Brasil tem aproximadamente cerca de 7.500 km de litoral, abrangendo praias, falésias, dunas, mangues, restingas etc. Porém, mais da metade disso está progressivamente sendo destruída pela erosão ou pelo acúmulo de sedimentos, agravados pela ação humana. Juntos, esses dois problemas - erosão e acúmulo - atingem hoje cerca de 60% do litoral brasileiro, segundo o livro Panorama da Erosão Costeira no Brasil. 
 A erosão costeira é um processo natural que ocorre nas áreas costeiras devido à ação das ondas, correntes e ventos. É um fenômeno que resulta na perda gradual de terra e sedimentos das praias, falésias e dunas, levando à diminuição do tamanho das praias e à destruição de estruturas na costa, incluindo casas, estradas, comércios, hotéis etc. Devido a esse risco de devastação e as consequências catastróficas à vida que pode causar, esse tema deve ser abordado e combatido.
