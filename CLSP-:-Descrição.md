@@ -6,7 +6,7 @@
 Alexandre Luiz Teixeira 
 Isaque Sérgio da Silva
 
-## ## Proposta da Aplicação
+### Proposta da Aplicação
 
 O Brasil tem aproximadamente cerca de 7.500 km de litoral, abrangendo praias, falésias, dunas, mangues, restingas etc. Porém, mais da metade disso está progressivamente sendo destruída pela erosão ou pelo acúmulo de sedimentos, agravados pela ação humana. Juntos, esses dois problemas - erosão e acúmulo - atingem hoje cerca de 60% do litoral brasileiro, segundo o livro Panorama da Erosão Costeira no Brasil.
  
