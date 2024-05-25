@@ -1,6 +1,6 @@
 
-### ### CLSP
-### ### (Cuide-se Litoral de São Paulo)
+### CLSP
+### (Cuide-se Litoral de São Paulo)
 
 
 Alexandre Luiz Teixeira 
