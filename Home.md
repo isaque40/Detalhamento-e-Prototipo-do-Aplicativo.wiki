@@ -1,7 +1,6 @@
 
-***
-### ### ****CLSP****
-### ### ****(Cuide-se Litoral de São Paulo)****
+### ### CLSP
+### ### (Cuide-se Litoral de São Paulo)
 
 
 Alexandre Luiz Teixeira 
@@ -31,6 +30,3 @@ Segundo um levantamento do Programa de Geologia e Geofísica Marinha de 2018, um
 Na regiao Sudeste e Sul o impacto não é tão grande quanto nas outras, atingindo  ordem de 15%, mas a situação não é relaxante. Na análises de campo, as imagens de satélite indicaram que 38% do litoral do Rio de Janeiro, cerca de 242 km, e 12% do de São Paulo, 75 km, apresentam tendência erosiva, mas sem recuo da linha de costa. Entretanto mesmo a largura da praia se mantendo a erosao interfere nas dunas, falésias e casas próximas a região do litoral. 
 
 Este cenário deve piorar ao passar dos anos e com ele traz os problemas como a redução da largura de faixa de areia das praias, perda ou desequilíbrio da fauna e flora, inundações e destruição de construções. Um exemplo é a Praia do Leste  no Iguapé, em São Paulo, que nos últimos anos perdeu cerca de 1.000 metros  de sua extensão, situação que após a pandemia se agravou ainda mais para a praia. As climáticas estão desempenhando um grande papel para a piora e aumento da erosão costeira, não só no Brasil, mas em todo o mundo, e devido a isso e levando em consideração a Segurança Pública e a Economia o aplicativo CLSP se torna relevante contra as Erosões Costeiras e posteriores desastres naturais e destruições que podem acontecer. 
-
-vhjvhj
-***
